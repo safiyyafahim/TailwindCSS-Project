@@ -1,0 +1,376 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="./output.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.3.1/css/all.min.css"
+        integrity="sha512-QeR2VH+lsBE5LSAe1Q5EnTBbe7XTBubt8dG93Y7gidSgdMCr8nVqKcfKAMyN96SV8KDbZVTDXChatu5G2KQGzg=="
+        crossorigin="anonymous" referrerpolicy="no-referrer">
+    <title>Edu.com</title>
+</head>
+
+<body class="bg-white text-mist-900 overflow-x-hidden">
+    <header class="relative z-50 bg-amber-50">
+        <div class="section-container flex justify-between items-center h-[70px]">
+            <a href="#">
+                <h1 class="text-blue-500 text-4xl font-bold">Edu.<span class="text-amber-400">com</span></h1>
+            </a>
+
+            <nav class="hidden lg:flex gap-8 font-semibold">
+                <a href="#" class="hover:text-amber-400">Home</a>
+                <a href="#" class="hover:text-amber-400">Courses <i class="fa-solid fa-angle-down text-xs"></i></a>
+                <a href="#" class="hover:text-amber-400">Teacher</a>
+                <a href="#" class="hover:text-amber-400">Contact</a>
+            </nav>
+
+            <div class="flex items-center gap-3">
+                <a href="#" class="btn-primary hidden lg:block">Sign In <i class="fa-solid fa-arrow-right text-xs"></i></a>
+                <button id="menu-btn" class="lg:hidden w-10 h-10 grid place-items-center text-2xl cursor-pointer"
+                    aria-label="Toggle menu" aria-expanded="false" aria-controls="mobile-menu">
+                    <i class="fa-solid fa-bars"></i>
+                </button>
+            </div>
+        </div>
+
+        <!-- Mobile menu -->
+        <nav id="mobile-menu" class="hidden lg:hidden absolute inset-x-0 top-full bg-white shadow-lg">
+            <div class="section-container flex flex-col py-2 font-semibold">
+                <a href="#" class="py-3 border-b border-mist-100">Home</a>
+                <a href="#" class="py-3 border-b border-mist-100">Courses</a>
+                <a href="#" class="py-3 border-b border-mist-100">Teacher</a>
+                <a href="#" class="py-3">Contact</a>
+                <a href="#" class="btn-primary w-full">Sign In <i class="fa-solid fa-arrow-right text-xs"></i></a>
+
+            </div>
+        </nav>
+    </header>
+
+    <main>
+        <!-- Hero -->
+        <section id="hero" class="bg-[linear-gradient(135deg,var(--color-amber-50)_45%,white_45%)]">
+            <div class="section-container grid lg:grid-cols-2 items-center gap-8 pt-6 pb-16 lg:pt-10 lg:pb-24">
+                <div class="grid gap-6 justify-center md:justify-start">
+
+                    <h2 class="text-4xl md:text-5xl lg:text-6xl font-bold leading-[1.2] relative">
+                        <svg class="absolute -top-5 -left-5 z-10 text-amber-400 -rotate-[30deg]" width="36" height="36"
+                            viewBox="0 0 32 32" fill="none" stroke="currentColor" stroke-width="3"
+                            stroke-linecap="round" aria-hidden="true">
+                            <path d="M16 14V4" />
+                            <path d="M10 18L3 11" />
+                            <path d="M22 18L29 11" />
+                        </svg>
+                        A New Way of <br class="hidden lg:block">
+                        <span class="relative inline-block">
+                            Digital Literacy
+                            <svg class="absolute left-0 -bottom-3 w-full h-3" viewBox="0 0 300 12"
+                                preserveAspectRatio="none" fill="none">
+                                <path d="M2 8 C 80 2, 200 2, 298 8" stroke="#fbbf24" stroke-width="3"
+                                    stroke-linecap="round" />
+                            </svg>
+                        </span>
+                    </h2>
+
+                    <p class="text-[1rem] my-3 lg:text-lg text-mist-500 max-w-sm lg:max-w-lg leading-[1.5]">A Solution
+                        for easy and flexible online learning, you can
+                        study anywhere through this platform</p>
+
+                    <div class="flex items-center gap-3">
+                        <button class="btn-primary cursor-pointer text-[1rem] lg:text-lg py-2 px-13">Get
+                            Started</button>
+                        <i class="fa-solid fa-circle-play cursor-pointer text-5xl text-amber-400"></i>
+                    </div>
+
+                    <div class="flex flex-wrap gap-x-6 gap-y-2 text-[1rem] lg:text-lg mt-3">
+                        <div><i class="fa-solid fa-circle-check text-blue-500"></i> Experienced mentor</div>
+                        <div><i class="fa-solid fa-circle-check text-blue-500"></i> Quality Videos</div>
+                        <div><i class="fa-solid fa-circle-check text-blue-500"></i> Affordable prices</div>
+                    </div>
+                </div>
+
+                <img class="w-full max-w-md lg:max-w-none mx-auto" src="../assets/image/image.webp" alt="hero-img">
+            </div>
+            <div class="section-container relative z-10 -mt-8 lg:-mt-10">
+                <div
+                    class="bg-white rounded-2xl shadow-lg p-8 grid grid-cols-2 lg:grid-cols-4 gap-y-4 text-center text-2xl font-bold text-mist-400">
+                    <a href="#">Udemy</a>
+                    <a href="#">coursera</a>
+                    <a href="#">facebook</a>
+                    <a href="#">Google</a>
+                </div>
+            </div>
+        </section>
+
+
+        <!--  How is work -->
+        <section class="py-12 lg:py-[5.5rem]">
+            <div class="section-container">
+                <h2 class="text-2xl md:text-4xl font-bold text-center mb-10">How is work</h2>
+
+                <div class="grid md:grid-cols-2 lg:grid-cols-4 gap-6">
+                    <div class="bg-blue-50 rounded-3xl px-5 py-8 text-center">
+                        <span
+                            class="mx-auto grid place-items-center w-14 h-14 rounded-full bg-blue-300 text-white text-xl"><i
+                                class="fa-solid fa-list-check"></i></span>
+                        <h3 class="text-[1.2rem] font-bold mt-4 mb-2">Set Your Plan</h3>
+                        <p class="text-[1rem] text-mist-500 leading-[1.6]">We always stay organized for what we want
+                            to
+                            teach people. It always good.</p>
+                    </div>
+                    <div class="bg-amber-50 rounded-3xl px-5 py-8 text-center">
+                        <span
+                            class="mx-auto grid place-items-center w-14 h-14 rounded-full bg-amber-400 text-white text-xl"><i
+                                class="fa-solid fa-magnifying-glass"></i></span>
+                        <h3 class="text-[1.2rem] font-bold mt-4 mb-2">Find Your Course</h3>
+                        <p class="text-[1rem] text-mist-500 leading-[1.6]">We always stay organized for what we want
+                            to
+                            teach people. It always good.</p>
+                    </div>
+                    <div class="bg-purple-50 rounded-3xl px-5 py-8 text-center">
+                        <span
+                            class="mx-auto grid place-items-center w-14 h-14 rounded-full bg-purple-400 text-white text-xl"><i
+                                class="fa-solid fa-chair"></i></span>
+                        <h3 class="text-[1.2rem] font-bold mt-4 mb-2">Book Your Seat</h3>
+                        <p class="text-[1rem] text-mist-500 leading-[1.6]">We always stay organized for what we want
+                            to
+                            teach people. It always good.</p>
+                    </div>
+                    <div class="bg-pink-50 rounded-3xl px-5 py-8 text-center">
+                        <span
+                            class="mx-auto grid place-items-center w-14 h-14 rounded-full bg-pink-300 text-white text-xl"><i
+                                class="fa-solid fa-award"></i></span>
+                        <h3 class="text-[1.2rem] font-bold mt-4 mb-2">Get Certificate</h3>
+                        <p class="text-[1rem] text-mist-500 leading-[1.6]">We always stay organized for what we want
+                            to teach people. It always good.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Access to.. -->
+        <section class="relative overflow-hidden py-12 lg:py-[5.5rem]">
+            <svg class="-z-20 absolute left-0 top-10 lg:top-16 text-amber-400 pointer-events-none
+            w-[110px] md:w-[150px] lg:w-[400px] h-auto" viewBox="0 0 170 90" fill="none" stroke="currentColor"
+                stroke-width="3" stroke-linecap="round" aria-hidden="true">
+                <path d="M0 78 C 30 78, 50 12, 95 10 C 130 8, 150 35, 162 70" />
+            </svg>
+            <div class="section-container grid lg:grid-cols-2 items-center gap-8">
+                <div class="relative">
+                    <div class="absolute inset-0 -z-10 rounded-full bg-blue-50"></div>
+                    <img class="w-full max-w-md mx-auto" src="../assets/image/langscapesimg-2.png" alt="img">
+                </div>
+
+                <div class="flex flex-col justify-center gap-5">
+                    <h2 class="text-3xl lg:text-4xl font-bold leading-[1.5]">Access to everything for everyone</h2>
+                    <p class="text-[1rem] lg:text-[1.2rem] text-mist-500">Easy secure access to digital learning
+                        resources
+                        should be the status in the education.</p>
+
+                    <div class="grid grid-cols-2 gap-3 text-[1rem] font-medium">
+                        <div><i class="fa-solid fa-circle-check text-blue-500 mr-2"></i>World-class</div>
+                        <div><i class="fa-solid fa-circle-check text-blue-500 mr-2"></i>Flexible</div>
+                        <div><i class="fa-solid fa-circle-check text-blue-500 mr-2"></i>Affordable</div>
+                        <div><i class="fa-solid fa-circle-check text-blue-500 mr-2"></i>Job-relevant</div>
+                    </div>
+
+                    <button class="btn-primary cursor-pointer">Get Started</button>
+                </div>
+            </div>
+        </section>
+
+        <!-- Latest Courses -->
+        <section class="py-12 lg:py-[5.5rem]">
+            <div class="section-container">
+                <div class="flex flex-col md:flex-row items-center justify-between gap-4">
+                    <div>
+                        <h2 class="text-2xl lg:text-4xl font-bold">Our Latest Courses</h2>
+                        <p class="mt-3 text-[1rem] text-mist-500 max-w-sm">Choose from 500+ online video courses with
+                            new additions published every month.</p>
+                    </div>
+                    <button class="btn-primary shrink-0 cursor-pointer self-start">View More</button>
+                </div>
+
+                <div class="mt-8 grid gap-6 md:grid-cols-2 lg:grid-cols-3">
+                    <div
+                        class="bg-white rounded-2xl overflow-hidden border border-mist-100 shadow-sm hover:-translate-0.5 hover:shadow-md">
+                        <img class="w-full h-[350px] object-cover" src="../assets/image/figma.jpg" alt="Figma course">
+                        <div class="p-4">
+                            <span class="text-[1rem] text-mist-500">UI/UX Course</span>
+                            <p class="font-semibold my-2">Figma training from beginner to pro course.</p>
+                            <p class="text-[1rem] text-mist-500">9h 20min · 14 Lesson</p>
+                        </div>
+                    </div>
+                    <div
+                        class="bg-white rounded-2xl overflow-hidden border border-mist-100 shadow-sm hover:-translate-0.5 hover:shadow-md">
+                        <img class="w-full h-[350px] object-cover" src="../assets/image/python.jpg" alt="Python course">
+                        <div class="p-4">
+                            <span class="text-[1rem] text-mist-500">UI/UX Course</span>
+                            <p class="font-semibold my-2">Python coding teaching from beginner to pro</p>
+                            <p class="text-[1rem] text-mist-500">9h 20min · 14 Lesson</p>
+                        </div>
+                    </div>
+                    <div
+                        class="bg-white rounded-2xl overflow-hidden border border-mist-100 shadow-sm hover:-translate-0.5 hover:shadow-md">
+                        <img class="w-full h-[350px] object-cover" src="../assets/image/DM.jpg"
+                            alt="Digital marketing course">
+                        <div class="p-4">
+                            <span class="text-[1rem] text-mist-500">UI/UX Course</span>
+                            <p class="font-semibold my-2">Digital marketing course beginner to pro</p>
+                            <p class="text-[1rem] text-mist-500">9h 20min · 14 Lesson</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Review -->
+        <section class="py-12 lg:py-[5.5rem]">
+            <div class="section-container">
+                <div class="flex flex-col md:flex-row items-center justify-between gap-4 mb-8">
+                    <h2 class="text-2xl lg:text-4xl font-bold">What our Client <br class="hidden md:block">are Saying
+                    </h2>
+                    <div class="flex items-center gap-2">
+                        <button
+                            class="w-9 h-9 grid place-items-center rounded-lg bg-white border border-mist-200 hover:bg-blue-500 hover:text-white cursor-pointer">
+                            <i class="fa-solid fa-angle-left"></i></button>
+                        <button
+                            class="w-9 h-9 grid place-items-center rounded-lg bg-white border border-mist-200 hover:bg-blue-500 hover:text-white cursor-pointer">
+                            <i class="fa-solid fa-angle-right"></i></button>
+                    </div>
+                </div>
+
+                <div class="grid gap-6 md:grid-cols-2">
+                    <div class="relative bg-white p-6 shadow-sm rounded-xl">
+                        <i class="fa-solid fa-quote-right text-amber-400 text-4xl absolute top-4 right-4"></i>
+                        <div class="flex items-center gap-4 mb-4">
+                            <div class="w-[50px] h-[50px] shrink-0">
+                                <img class="w-full h-full object-cover rounded-full"
+                                    src="../assets/image/7a4b93478d2714619cec75e510ba9e1e.jpg" alt="image">
+                            </div>
+                            <div>
+                                <h3 class="font-semibold">Alex Goncharov</h3>
+                                <p class="text-[1rem] text-mist-500">Los Angeles, CA</p>
+                            </div>
+                        </div>
+                        <p class="text-[1rem] text-mist-500 leading-[1.5]">Easy secure access to digital should the
+                            status
+                            in the education. One of the advantages of online learning at home is that the learning
+                            process.</p>
+                    </div>
+
+                    <div class="relative bg-white p-6 shadow-sm rounded-xl">
+                        <i class="fa-solid fa-quote-right text-amber-400 text-4xl absolute top-4 right-4"></i>
+                        <div class="flex items-center gap-4 mb-4">
+                            <div class="w-[50px] h-[50px] shrink-0">
+                                <img class="w-full h-full object-cover rounded-full"
+                                    src="../assets/image/7a4b93478d2714619cec75e510ba9e1e.jpg" alt="image">
+                            </div>
+                            <div>
+                                <h3 class="font-semibold">Andrew Smith</h3>
+                                <p class="text-[1rem] text-mist-500">Fort Mills, SC</p>
+                            </div>
+                        </div>
+                        <p class="text-[1rem] text-mist-500 leading-[1.6]">Easy secure access to digital should the
+                            status
+                            in the education. One of the advantages of online learning at home is that the learning
+                            process.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Newsletter -->
+        <section class="py-12 lg:py-[5.5rem]">
+            <div class="section-container">
+                <div class="bg-blue-500 rounded-3xl text-center text-white px-6 py-12 lg:py-16">
+                    <h2 class="text-2xl lg:text-4xl font-bold">Subscribe Us To Newsletter</h2>
+                    <p class="mt-4 text-[1rem] text-blue-50 max-w-md mx-auto">Stay updated with our educational news. We
+                        promise not to spam mail update. Subscribe now</p>
+
+                    <div class="relative mt-8 max-w-md mx-auto">
+                        <input type="email" aria-label="Email address" placeholder="Enter your email"
+                            class="w-[80%] h-10 rounded-full bg-white text-mist-900 pl-5 pr-28 outline-none">
+                        <button
+                            class="btn-primary absolute right-1 top-1/2 -translate-y-1/2 bg-amber-400 cursor-pointer">Send</button>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="py-12">
+        <div class="section-container grid gap-10 lg:grid-cols-[1fr_2fr]">
+            <div>
+                <h2 class="text-2xl font-bold text-blue-500">Edu.<span class="text-amber-400">com</span></h2>
+                <p class="mt-4 text-[1rem] text-mist-500 max-w-xs">Solution for easy and flexible online learning, you
+                    can study anywhere through this platform</p>
+                <div class="flex gap-5 mt-6 text-xl text-blue-500">
+                    <a href="#"><i class="fa-brands fa-facebook"></i></a>
+                    <a href="#"><i class="fa-brands fa-twitter"></i></a>
+                    <a href="#"><i class="fa-brands fa-youtube"></i></a>
+                </div>
+            </div>
+
+            <div class="grid grid-cols-2 md:grid-cols-3 gap-8 text-[1rem] text-mist-500">
+                <div class="flex flex-col gap-3">
+                    <h3 class="text-[1.1rem] font-semibold text-mist-900">Programs</h3>
+                    <a href="#">Learning Modules</a>
+                    <a href="#">Partnership</a>
+                    <a href="#">Event</a>
+                    <a href="#">Watch Demo</a>
+                </div>
+                <div class="flex flex-col gap-3">
+                    <h3 class="text-[1.1rem] font-semibold text-mist-900">About</h3>
+                    <a href="#">Our Company</a>
+                    <a href="#">Career</a>
+                    <a href="#">Investor Relations</a>
+                    <a href="#">Social Impact</a>
+                </div>
+                <div class="flex flex-col gap-3">
+                    <h3 class="text-[1.1rem] font-semibold text-mist-900">Resources</h3>
+                    <a href="#">Contact</a>
+                    <a href="#">Give Feedback</a>
+                    <a href="#">System Status</a>
+                    <a href="#">Privacy Policy</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        const menuBtn = document.getElementById('menu-btn');
+        const mobileMenu = document.getElementById('mobile-menu');
+        const menuIcon = menuBtn.querySelector('i');
+
+        function setMenu(open) {
+            mobileMenu.classList.toggle('hidden', !open);
+            menuBtn.setAttribute('aria-expanded', open);
+            menuIcon.classList.toggle('fa-bars', !open);
+            menuIcon.classList.toggle('fa-xmark', open);
+        }
+
+        // toggle on button click
+        menuBtn.addEventListener('click', () => {
+            setMenu(mobileMenu.classList.contains('hidden'));
+        });
+
+        // close after tapping a link
+        mobileMenu.querySelectorAll('a').forEach(link => {
+            link.addEventListener('click', () => setMenu(false));
+        });
+
+        // close with Escape
+        document.addEventListener('keydown', (e) => {
+            if (e.key === 'Escape') setMenu(false);
+        });
+
+        // close if the screen grows to desktop size
+        window.matchMedia('(min-width: 1024px)').addEventListener('change', (e) => {
+            if (e.matches) setMenu(false);
+        });
+    </script>
+
+</body>
+
+</html>

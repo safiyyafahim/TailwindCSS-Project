@@ -1,0 +1,16 @@
+@import "tailwindcss";
+
+
+@layer components {
+  .section-container {
+    @apply w-full max-w-7xl mx-auto px-6;
+  }
+
+  .btn-primary {
+    @apply inline-flex items-center justify-center gap-2 bg-blue-500 text-white px-5 py-2 rounded-full text-center w-fit font-medium;
+  }
+
+  .btn-primary:hover {
+    @apply -translate-0.5;
+  }
+}
